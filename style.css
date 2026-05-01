@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap');
+:root {
+    --primary-olive: #5a6e4f;
+    --text-gold: #c5a059;
+    --dark-bg: #000000;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Header & Navigation */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 8%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.8), transparent);
+}
+
+.logo h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    display: block;
+    font-size: 0.7rem;
+    color: var(--primary-green);
+    letter-spacing: 5px;
+    text-align: center;
+}
+
+.logo-icon {
+    width: 50px;
+    margin-bottom: 5px;
+}
+nav {
+    align-self: flex-start; 
+    margin-top: -10px; /* الارتفاع الذي حددناه سابقاً */
+    padding-bottom: 15px; 
+    border-bottom: 2px solid #ffffff; /* الخط الزيتوني تحت القائمة بالكامل */
+}
+nav {
+    align-self: flex-start; /* رفعه للأعلى */
+    padding-top: 25px; /* مسافة بسيطة من السقف */
+}
+
+nav ul { display: flex; list-style: none; }
+nav ul li { margin-right: 25px; }
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 300;
+    transition: 0.3s;
+}
+
+nav ul li a:hover{
+    border-bottom: 2px solid #e4b9e4;
+}
+
+nav ul li a:hover { color: var(--primary-green); }nav ul li a { color: rgb(255, 255, 255); text-decoration: none; font-size: 0.8rem; letter-spacing: 1px; }
+/* Hero Branding */
+.hero {
+    height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    text-align: center;
+}
+
+.main-title {
+    font-size: 4.5rem;
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 10px;
+    margin: 10px 0;
+}
+
+.subtitle-bold { letter-spacing: 6px; font-weight: 600; color: var(--primary-olive); }
+.italic { font-style: italic; color: #888; font-family: 'Playfair Display', serif; }
+.visit-us { font-size: 0.75rem; color: #666; margin-top: 20px; letter-spacing: 3px; }
+
+/* Decorative Circles using your images */
+.circle-img {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    border: 6px solid rgba(90, 110, 79, 0.3);
+    background-size: cover;
+    background-position: center;
+}
+
+.left-circle {
+    left: -180px;
+    top: 15%;
+    background-image: url('img/Gemini_Generated_Image_6gd5cq6gd5cq6gd5\(1\).png');
+}
+
+.right-circle {
+    right: -188px;
+    bottom: -15%;
+    background-image: url('img/Gemini_Generated_Image_6gd5cq6gd5cq6gd5\(3\).png');
+}
+
+/* About & Info */
+.about { padding: 80px 10%; text-align: center; }
+.about-container { max-width: 700px; margin: 0 auto; }
+.about h3 { font-family: 'Playfair Display', serif; color: var(--text-gold); margin-bottom: 25px; }
+
+.more-info {
+    background-color: var(--primary-olive);
+    color: white;
+    border: none;
+    padding: 12px 35px;
+    margin-top: 30px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.more-info:hover { opacity: 0.8; letter-spacing: 1px; }
+
+/* Feature Cards */
+.menu-section { padding: 60px 8%; }
+.menu-grid { display: flex; gap: 30px; }
+.menu-card {
+    background: #0d0d0d;
+    padding: 40px 20px;
+    text-align: center;
+    flex: 1;
+    border: 1px solid #1a1a1a;
+}
+
+.feature-img-wrapper {
+    width: 160px;
+    height: 160px;
+    margin: 0 auto 25px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid var(--primary-olive);
+}
+
+.menu-img { width: 100%; height: 100%; object-fit: cover; }
+.menu-card h4 { font-family: 'Playfair Display', serif; margin-bottom: 10px; }
+.menu-card p { font-size: 0.85rem; color: #777; }
